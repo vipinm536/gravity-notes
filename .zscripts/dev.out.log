@@ -1,0 +1,284 @@
+==========================================
+[2026-03-13 16:36:13] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.34ms] ".env"
+bun install v1.3.10 (30e609e0)
+
++ @tailwindcss/postcss@4.1.18
++ @types/react@19.2.8
++ @types/react-dom@19.2.3
++ bun-types@1.3.6
++ eslint@9.39.2
++ eslint-config-next@16.1.3
++ tailwindcss@4.1.18
++ tw-animate-css@1.4.0
++ typescript@5.9.3
++ @dnd-kit/core@6.3.1
++ @dnd-kit/sortable@10.0.0
++ @dnd-kit/utilities@3.2.2
++ @hookform/resolvers@5.2.2
++ @mdxeditor/editor@3.52.3
++ @prisma/client@6.19.2
++ @radix-ui/react-accordion@1.2.12
++ @radix-ui/react-alert-dialog@1.1.15
++ @radix-ui/react-aspect-ratio@1.1.8
++ @radix-ui/react-avatar@1.1.11
++ @radix-ui/react-checkbox@1.3.3
++ @radix-ui/react-collapsible@1.1.12
++ @radix-ui/react-context-menu@2.2.16
++ @radix-ui/react-dialog@1.1.15
++ @radix-ui/react-dropdown-menu@2.1.16
++ @radix-ui/react-hover-card@1.1.15
++ @radix-ui/react-label@2.1.8
++ @radix-ui/react-menubar@1.1.16
++ @radix-ui/react-navigation-menu@1.2.14
++ @radix-ui/react-popover@1.1.15
++ @radix-ui/react-progress@1.1.8
++ @radix-ui/react-radio-group@1.3.8
++ @radix-ui/react-scroll-area@1.2.10
++ @radix-ui/react-select@2.2.6
++ @radix-ui/react-separator@1.1.8
++ @radix-ui/react-slider@1.3.6
++ @radix-ui/react-slot@1.2.4
++ @radix-ui/react-switch@1.2.6
++ @radix-ui/react-tabs@1.1.13
++ @radix-ui/react-toast@1.2.15
++ @radix-ui/react-toggle@1.1.10
++ @radix-ui/react-toggle-group@1.1.11
++ @radix-ui/react-tooltip@1.2.8
++ @reactuses/core@6.1.9
++ @tanstack/react-query@5.90.19
++ @tanstack/react-table@8.21.3
++ class-variance-authority@0.7.1
++ clsx@2.1.1
++ cmdk@1.1.1
++ date-fns@4.1.0
++ embla-carousel-react@8.6.0
++ framer-motion@12.26.2
++ input-otp@1.4.2
++ lucide-react@0.525.0
++ next@16.1.3
++ next-auth@4.24.13
++ next-intl@4.7.0
++ next-themes@0.4.6
++ prisma@6.19.2
++ react@19.2.3
++ react-day-picker@9.13.0
++ react-dom@19.2.3
++ react-hook-form@7.71.1
++ react-markdown@10.1.0
++ react-resizable-panels@3.0.6
++ react-syntax-highlighter@15.6.6
++ recharts@2.15.4
++ sharp@0.34.5
++ sonner@2.0.7
++ tailwind-merge@3.4.0
++ tailwindcss-animate@1.0.7
++ uuid@11.1.0
++ vaul@1.1.2
++ z-ai-web-dev-sdk@0.0.17
++ zod@4.3.5
++ zustand@5.0.10
+
+827 packages installed [11.72s]
+==========================================
+[2026-03-13 16:36:24] Completed: bun install
+[LOG] Step: bun install | Duration: 11s
+==========================================
+
+==========================================
+[2026-03-13 16:36:24] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "custom.db" at "file:/home/z/my-project/db/custom.db"
+
+SQLite database custom.db created at file:/home/z/my-project/db/custom.db
+
+🚀  Your database is now in sync with your Prisma schema. Done in 18ms
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (v6.19.2) to ./node_modules/@prisma/client in 70ms
+┌─────────────────────────────────────────────────────────┐
+│  Update available 6.19.2 -> 7.5.0                       │
+│                                                         │
+│  This is a major update - please follow the guide at    │
+│  https://pris.ly/d/major-version-upgrade                │
+│                                                         │
+│  Run the following to update                            │
+│    npm i --save-dev prisma@latest                       │
+│    npm i @prisma/client@latest                          │
+└─────────────────────────────────────────────────────────┘
+
+==========================================
+[2026-03-13 16:36:26] Completed: bun run db:push
+[LOG] Step: bun run db:push | Duration: 2s
+==========================================
+
+==========================================
+[2026-03-13 16:36:26] Starting: Starting Next.js dev server
+==========================================
+[BUN] Starting development server...
+==========================================
+$ next dev -p 3000 2>&1 | tee dev.log
+[2026-03-13 16:36:26] Completed: Starting Next.js dev server
+[LOG] Step: Starting Next.js dev server | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-13 16:36:26] Starting: Waiting for Next.js dev server
+==========================================
+Waiting for Next.js dev server to be ready on localhost:3000...
+Attempt 1/60: Next.js dev server not ready yet, waiting...
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.2.108:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+  	- include was updated to add '.next/dev/types/**/*.ts'
+
+  The following mandatory changes were made to your tsconfig.json:
+
+  	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+✓ Ready in 939ms
+ GET / 200 in 2.9s (compile: 2.8s, render: 127ms)
+Next.js dev server is ready!
+ GET / 200 in 2.9s (compile: 2.7s, render: 192ms)
+==========================================
+[2026-03-13 16:36:30] Completed: Waiting for Next.js dev server
+[LOG] Step: Waiting for Next.js dev server | Duration: 4s
+==========================================
+
+==========================================
+[2026-03-13 16:36:30] Starting: Health check
+==========================================
+[BUN] Performing health check...
+ GET / 200 in 22ms (compile: 1734µs, render: 20ms)
+[BUN] Health check passed
+==========================================
+[2026-03-13 16:36:30] Completed: Health check
+[LOG] Step: Health check | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-13 16:36:30] Starting: Starting mini-services
+==========================================
+Found mini-services directory, scanning for sub-services...
+Mini-services startup completed. Started 0 service(s).
+==========================================
+[2026-03-13 16:36:30] Completed: Starting mini-services
+[LOG] Step: Starting mini-services | Duration: 0s
+==========================================
+
+Next.js dev server is running in background (PID: 337).
+Use 'kill 337' to stop it.
+✓ Compiled in 236ms
+✓ Compiled in 1029ms
+ GET / 200 in 76ms (compile: 45ms, render: 31ms)
+⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 146ms (compile: 3ms, render: 143ms)
+✓ Compiled in 164ms
+ GET / 200 in 53ms (compile: 35ms, render: 18ms)
+✓ Compiled in 296ms
+ GET / 200 in 104ms (compile: 5ms, render: 99ms)
+ GET / 200 in 42ms (compile: 3ms, render: 38ms)
+ GET / 200 in 36ms (compile: 5ms, render: 31ms)
+ GET /sourceMap/chrome/css/interactive_balloon.css.map 404 in 471ms (compile: 362ms, render: 109ms)
+ GET /sourceMap/chrome/css/download_scan_popup.css.map 404 in 486ms (compile: 395ms, render: 91ms)
+⚠ Cross origin request detected from preview-chat-cb1f250c-68db-4daf-b6c9-14ad7602a6bc.space.z.ai to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /sourceMap/chrome/css/download_scan_popup.css.map 404 in 40ms (compile: 6ms, render: 33ms)
+ GET / 200 in 41ms (compile: 4ms, render: 37ms)
+ GET / 200 in 39ms (compile: 2ms, render: 37ms)
+✓ Compiled in 133ms
+✓ Compiled in 150ms
+ GET / 200 in 181ms (compile: 50ms, render: 131ms)
+✓ Compiled in 214ms
+ GET / 200 in 204ms (compile: 55ms, render: 149ms)
+✓ Compiled in 938ms
+ GET / 200 in 105ms (compile: 68ms, render: 37ms)
+✓ Compiled in 344ms
+✓ Compiled in 130ms
+✓ Compiled in 108ms
+ GET / 200 in 246ms (compile: 59ms, render: 186ms)
+ GET / 200 in 77ms (compile: 7ms, render: 70ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+ GET / 200 in 45ms (compile: 5ms, render: 40ms)
+ GET / 200 in 39ms (compile: 4ms, render: 35ms)
+ GET / 200 in 39ms (compile: 3ms, render: 36ms)
+ GET / 200 in 30ms (compile: 3ms, render: 27ms)
+ GET / 200 in 34ms (compile: 3ms, render: 31ms)
+✓ Compiled in 231ms
+⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./src/app/page.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 51ms (compile: 3ms, render: 48ms)
+ GET / 200 in 239ms (compile: 53ms, render: 186ms)
+ GET / 200 in 52ms (compile: 22ms, render: 30ms)
+ GET / 200 in 37ms (compile: 3ms, render: 34ms)
+✓ Compiled in 183ms
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET / 200 in 188ms (compile: 54ms, render: 134ms)
+✓ Compiled in 226ms
+✓ Compiled in 119ms
+✓ Compiled in 127ms
+✓ Compiled in 144ms
+ GET / 200 in 164ms (compile: 53ms, render: 112ms)
+ GET / 200 in 37ms (compile: 3ms, render: 34ms)
+ GET / 200 in 34ms (compile: 5ms, render: 29ms)
+ GET / 200 in 28ms (compile: 2ms, render: 26ms)
+ GET / 200 in 28ms (compile: 2ms, render: 26ms)
+ GET / 200 in 27ms (compile: 1998µs, render: 25ms)
+✓ Compiled in 199ms
+ GET / 200 in 178ms (compile: 48ms, render: 129ms)
+ GET / 200 in 36ms (compile: 3ms, render: 33ms)
+ GET / 200 in 40ms (compile: 3ms, render: 36ms)
+ GET / 200 in 32ms (compile: 2ms, render: 30ms)
+✓ Compiled in 234ms
+✓ Compiled in 150ms
+ GET / 200 in 182ms (compile: 52ms, render: 131ms)
+ GET / 200 in 36ms (compile: 2ms, render: 33ms)
+ GET / 200 in 24ms (compile: 1962µs, render: 22ms)
+ GET / 200 in 28ms (compile: 2ms, render: 25ms)
+ GET / 200 in 27ms (compile: 2ms, render: 24ms)
+ GET / 200 in 25ms (compile: 4ms, render: 21ms)
+ GET / 200 in 24ms (compile: 2ms, render: 22ms)
+ GET / 200 in 27ms (compile: 1830µs, render: 25ms)
+✓ Compiled in 189ms
+✓ Compiled in 144ms
+ GET / 200 in 162ms (compile: 47ms, render: 115ms)
+ GET / 200 in 22ms (compile: 1971µs, render: 20ms)
+ GET / 200 in 37ms (compile: 3ms, render: 34ms)
+ GET / 200 in 32ms (compile: 1859µs, render: 30ms)
+ GET / 200 in 24ms (compile: 1787µs, render: 22ms)
+ GET / 200 in 26ms (compile: 3ms, render: 24ms)
+✓ Compiled in 165ms
+✓ Compiled in 174ms
+✓ Compiled in 195ms
+✓ Compiled in 207ms
+✓ Compiled in 142ms
+ GET / 200 in 184ms (compile: 55ms, render: 129ms)
+ GET / 200 in 30ms (compile: 2ms, render: 27ms)
+ GET / 200 in 24ms (compile: 1929µs, render: 22ms)
+ GET / 200 in 33ms (compile: 2ms, render: 30ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+✓ Compiled in 146ms
+ GET / 200 in 169ms (compile: 54ms, render: 115ms)
+✓ Compiled in 188ms
+ GET / 200 in 214ms (compile: 51ms, render: 163ms)
+ GET / 200 in 35ms (compile: 3ms, render: 32ms)
+ GET / 200 in 26ms (compile: 1888µs, render: 25ms)
